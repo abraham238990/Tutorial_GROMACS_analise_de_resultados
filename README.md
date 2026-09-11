@@ -1,5 +1,7 @@
 # Comandos para Extração e Análise de Resultados — GROMACS
 
+**Autor:** Abraham Contreras
+
 > **Guia Rápido de Pós-Processamento e Análises de Dinâmica Molecular (MD)**
 
 ---
