@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/Cabecalho.png" alt="Cabeçalho" width="100%">
+</p>
+
 # Comandos para Extração e Análise de Resultados — GROMACS
 
 **Autor:** Abraham Contreras
@@ -225,3 +229,6 @@ awk '!/^[#@]/ {print $1, $2}' sasa.xvg > sasa.txt
 awk '!/^[#@]/ {print $1, $2, $3}' hbnum.xvg > hbnum.txt
 
 ```
+<p align="center">
+  <img src="images/footer.png" alt="Rodapé" width="100%">
+</p>
