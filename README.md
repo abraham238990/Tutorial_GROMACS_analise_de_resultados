@@ -2,7 +2,7 @@
   <img src="images/Cabecalho.png" alt="Cabeçalho" width="100%">
 </p>
 
-# Comandos para Extração e Análise de Resultados — GROMACS
+# Comandos para Extração e Análise de Resultados no GROMACS
 
 **Autor:** Abraham Contreras
 
